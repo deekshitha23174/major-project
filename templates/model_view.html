@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ model }} Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>{{ model }} Model Analysis</h1>
+
+<div class="result-box">
+    <p><b>Detected Event:</b> {{ event }}</p>
+    <p><b>Mitigation Action:</b> {{ mitigation }}</p>
+    <img src="data:image/png;base64,{{ plot_url }}">
+</div>
+
+<a href="/"><button>Back to Main Result</button></a>
+
+</body>
+</html>
